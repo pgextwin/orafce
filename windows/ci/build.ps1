@@ -94,7 +94,7 @@ if($pgMajor -ge 19){$mesonStdArg=' -Dc_std=c11'}
 call "$devcmd" -arch=x64 -host_arch=x64
 if errorlevel 1 exit /b %errorlevel%
 set "PATH=$PgRoot\bin;%PATH%"
-"$python" -m mesonbuild.mesonmain setup "$builddir" "$UpstreamDir" --backend ninja --buildtype=plain$mesonStdArg
+"$python" -m mesonbuild.mesonmain setup "$builddir" "$UpstreamDir" --backend ninja --buildtype=release$mesonStdArg
 if errorlevel 1 exit /b %errorlevel%
 "$python" -m mesonbuild.mesonmain compile -C "$builddir"
 if errorlevel 1 exit /b %errorlevel%
