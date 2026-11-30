@@ -3,9 +3,9 @@
   "name": "orafce",
   "upstream": {
     "repository": "orafce/orafce",
-    "ref": "VERSION_4_17_2",
-    "version": "4.17.2",
-    "commit": "0fc291384f2520d6084f59832827626682be5318"
+    "ref": "VERSION_4_17_3",
+    "version": "4.17.3",
+    "commit": "c03eefe5fcfe59c4a5b564676be3ffb33e191e5d"
   },
   "postgresql": {
     "majors": [
